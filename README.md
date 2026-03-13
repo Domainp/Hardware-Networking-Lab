@@ -1,6 +1,6 @@
 # 🛡️ A+ Hardware & Networking Lab
 **Author:** Domainp  
-**Course:** CompTIA A+   
+**Course:**  A+  Lab 
 
 ---
 
